@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>عرض تصميم مقترح — مراكز القاهرة لطب الأسنان (غير رسمي)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1f3054;--navy-d:#16223d;--navy-l:#e9edf5;--gold:#b7791f;--bg:#f6f8fb;--ink:#1c2433;--mut:#55607a;--r:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:Tajawal,Cairo,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.75;padding-top:38px;overflow-x:hidden}
+h1,h2,h3{font-family:Cairo,Tajawal,sans-serif;line-height:1.35;color:var(--navy)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.badge{position:fixed;top:0;right:0;left:0;z-index:100;background:#fff3cd;color:#5c4400;border-bottom:2px solid #e0b73a;text-align:center;font:700 14px/1.3 Cairo,sans-serif;padding:8px 10px;min-height:38px}
+header{position:sticky;top:38px;z-index:50;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{font:800 18px Cairo,sans-serif;display:flex;gap:10px;align-items:center}
+.brand b{background:#fff;color:var(--navy);border-radius:8px;padding:2px 10px;font-size:18px}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{opacity:.9}nav a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:8px;font:700 16px Cairo,sans-serif;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--navy-d)}
+.btn.out{background:transparent;color:var(--navy)}
+.btn.w{background:#fff;color:var(--navy);border-color:#fff}
+.btn.ow{background:transparent;color:#fff;border-color:#fff}
+header .btn{min-height:42px;padding:0 18px;background:#fff;color:var(--navy);border-color:#fff}
+.hero{position:relative;color:#fff;background:var(--navy-d) url(img/hero.jpg) center/cover;min-height:520px;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(22,34,61,.93) 0,rgba(22,34,61,.82) 45%,rgba(22,34,61,.25) 100%)}
+.hero .wrap{position:relative;padding-top:70px;padding-bottom:90px}
+.eyebrow{font:700 14px Cairo,sans-serif;letter-spacing:.02em;color:var(--gold);margin-bottom:10px}
+.hero .eyebrow{color:#f2c46d}
+.hero h1{color:#fff;font-size:44px;max-width:620px;margin-bottom:14px}
+.hero p{max-width:540px;font-size:19px;opacity:.95;margin-bottom:26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.quick{margin-top:-46px;position:relative;z-index:5}
+.quick .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.qc{background:#fff;border-radius:var(--r);box-shadow:0 8px 28px rgba(31,48,84,.15);padding:18px 22px;display:flex;gap:14px;align-items:center}
+.qc i{font-style:normal;background:var(--navy-l) radial-gradient(circle,var(--navy) 6px,transparent 7px);font-size:26px;width:48px;height:48px;border-radius:50%;background:var(--navy-l);display:grid;place-items:center;flex:none}
+.qc b{display:block;font-family:Cairo;color:var(--navy)}
+.qc span{font-size:15px;color:var(--mut)}
+.ph{background:#fff8e1;border:1px dashed var(--gold);color:#7a5200;border-radius:6px;padding:0 6px;font-weight:700;direction:rtl;display:inline-block}
+section{padding:76px 0}
+h2{font-size:34px;margin-bottom:14px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:34px}
+.legacy .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.legacy img{border-radius:var(--r);aspect-ratio:9/7;object-fit:cover;width:100%}
+.stat{display:inline-block;background:var(--navy);color:#fff;border-radius:10px;padding:10px 18px;margin:12px 0 18px;font-family:Cairo}
+.stat b{font-size:28px;display:block;line-height:1.1}
+.stat small{opacity:.85}
+.tech{background:var(--navy);color:#fff}
+.tech h2,.tech .eyebrow{color:#fff}.tech .eyebrow{color:#f2c46d}
+.tech .sub{color:#cfd7e8}
+.cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.tc i{display:block;width:40px;height:4px;border-radius:2px;background:#f2c46d;margin-bottom:12px}
+.tc h3{color:#fff;font-size:19px}.tc p{font-size:15px;color:#cfd7e8}
+.svc{background:var(--bg)}
+.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.card{background:#fff;border:1px solid #e1e6ef;border-radius:var(--r);padding:20px}
+.card i{display:block;width:34px;height:34px;border-radius:50%;background:var(--navy-l) radial-gradient(circle,var(--navy) 5px,transparent 6px);margin-bottom:8px}
+.card h3{font-size:17px}
+.card small{display:block;color:var(--mut);font:500 13px Tajawal;direction:ltr;text-align:right}
+.note{font-size:14px;color:var(--mut);margin-top:18px}
+.lab .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.lab img{border-radius:var(--r);aspect-ratio:9/7;object-fit:cover;width:100%}
+.gal{background:var(--navy-d)}
+.gal h2,.gal .eyebrow{color:#fff}.gal .eyebrow{color:#f2c46d}
+.gal .g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.credit{font-size:13px;color:#aab4cb;margin-top:14px}
+.ba{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ba .card{padding:14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.pair div{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:var(--navy-l);display:grid;place-items:center;text-align:center;font-size:13px;color:var(--mut);border:1px dashed #9aa6c1;padding:6px}
+.pair img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pair em{position:absolute;top:6px;right:6px;z-index:2;background:var(--navy);color:#fff;font:700 12px Cairo;padding:1px 8px;border-radius:5px;font-style:normal}
+.br{background:var(--bg)}
+.brs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.brs .card{padding:26px}
+.brs h3{font-size:22px;margin-bottom:10px}
+.brs p{margin-bottom:8px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:44px}
+form{background:#fff;border:1px solid #e1e6ef;border-radius:var(--r);padding:26px;box-shadow:0 8px 24px rgba(31,48,84,.08)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font:700 14px Cairo;margin-bottom:12px;color:var(--navy)}
+input,textarea{display:block;width:100%;margin-top:4px;min-height:46px;border:1px solid #b9c3d8;border-radius:8px;padding:8px 12px;font:400 16px Tajawal;background:#fff}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--navy);outline-offset:1px}
+.err{color:#b3261e;font-size:13px;font-weight:500;min-height:0;display:block}
+.thanks{display:none;text-align:center;padding:30px 10px}
+.thanks h3{font-size:24px;margin-bottom:8px}
+footer{background:var(--navy-d);color:#cfd7e8;padding:44px 0 90px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3{color:#fff;font-size:17px;margin-bottom:8px}
+footer a{display:block}
+.fine{border-top:1px solid #34456b;margin-top:26px;padding-top:16px;grid-column:1/-1;font-size:13px}
+@media(max-width:900px){
+ nav{display:none}
+ .grid5{grid-template-columns:repeat(2,1fr)}
+ .cols4{grid-template-columns:repeat(2,1fr)}
+ .legacy .wrap,.lab .wrap,.contact .wrap,.brs,.ba{grid-template-columns:1fr}
+ .gal .g{grid-template-columns:repeat(2,1fr)}
+ footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ .badge{font-size:12.5px;padding:6px 8px}
+ .hero h1{font-size:32px}.hero p{font-size:17px}
+ h2{font-size:27px}
+ section{padding:52px 0}
+ .quick .wrap{grid-template-columns:1fr}
+ .grid5{grid-template-columns:1fr}
+ .f2{grid-template-columns:1fr}
+ .brand{font-size:15px}
+ header .btn{padding:0 12px;font-size:14px}
+ .hero .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="badge" role="note">عرض تصميم مقترح — غير رسمي</div>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top"><b>CDC</b><span>مراكز القاهرة لطب الأسنان</span></a>
+  <nav aria-label="القائمة الرئيسية">
+   <a href="#about">من نحن</a><a href="#services">العلاجات</a><a href="#gallery">معرض الصور</a><a href="#branches">الفروع</a><a href="#contact">تواصل معنا</a>
+  </nav>
+  <a class="btn" href="#contact">احجز موعد</a>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div class="eyebrow">أهلاً بك في مراكز القاهرة لطب الأسنان</div>
+  <h1>تميّز في طب الأسنان منذ ١٩٨٢</h1>
+  <p>من الزراعة المتقدمة إلى التيجان في نفس اليوم، فريقنا يواصل أكثر من ٤٠ عاماً من الرعاية الموثوقة.</p>
+  <div class="row">
+   <a class="btn w" href="#contact">احجز موعد</a>
+   <a class="btn ow" href="#contact">اتصل: <span class="ph" style="margin-right:6px;color:#7a5200">[رقم الهاتف — يحدده العميل]</span></a>
+  </div>
+ </div>
+</div>
+
+<div class="quick"><div class="wrap">
+ <div class="qc"><i></i><div><b>اتصل بنا</b><span><span class="ph">[الرقم الرسمي — بانتظار تأكيد العيادة]</span></span></div></div>
+ <div class="qc"><i></i><div><b>زر أقرب فرع</b><span><a href="#branches" style="text-decoration:underline">المهندسين · الشيخ زايد</a></span></div></div>
+</div></div>
+
+<section class="legacy" id="about"><div class="wrap">
+ <img src="img/legacy.jpg" alt="طبيبة أسنان تفحص مريضة داخل عيادة (صورة توضيحية)" loading="lazy">
+ <div>
+  <div class="eyebrow">إرث من التميّز</div>
+  <h2>أكثر من ٤٠ عاماً من الخبرة</h2>
+  <p>الفلسفة التي بُنيت عليها المراكز: تجربة علاج شخصية وهادئة، ومنهجيات تقنية متقدمة تُطوَّر باستمرار، مع رعاية تهتم بالتفاصيل لكل مريض.</p>
+  <div class="stat"><b dir="ltr">25K+</b><small>رقم وارد في موقع العيادة الحالي، يُراجَع قبل الاعتماد</small></div>
+  <p><a class="btn out" href="#services">اعرف المزيد</a></p>
+ </div>
+</div></section>
+
+<section class="tech" id="tech"><div class="wrap">
+ <div class="eyebrow">اكتشف تقنياتنا</div>
+ <h2>تقنيات متقدمة ومرافق حديثة</h2>
+ <p class="sub">كل ما تحتاجه من مكان واحد لطب الأسنان.</p>
+ <div class="cols4">
+  <div class="tc"><i></i><h3>طب الأسنان بالليزر</h3><p>ليزر متقدم لعلاج اللثة والتعقيم وتسريع الالتئام براحة أكبر.</p></div>
+  <div class="tc"><i></i><h3>الأشعة الرقمية</h3><p>صور أشعة رقمية عالية الدقة لتشخيص أدق وتخطيط علاج أفضل.</p></div>
+  <div class="tc"><i></i><h3>كاميرات داخل الفم</h3><p>صور واضحة تساعدك على فهم حالتك وخطة علاجك.</p></div>
+  <div class="tc"><i></i><h3>وحدات التعقيم</h3><p>منظومة تعقيم مخصصة لأدوات العيادة وفق المعايير المعتمدة.</p></div>
+ </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+ <div class="eyebrow">في مراكز القاهرة لطب الأسنان</div>
+ <h2>رعاية شاملة لكل حالة</h2>
+ <div class="grid5">
+  <div class="card"><i></i><h3>زراعة الأسنان</h3><small>Dental Implants</small></div>
+  <div class="card"><i></i><h3>علاج العصب</h3><small>Root Canal Treatments</small></div>
+  <div class="card"><i></i><h3>تقويم الأسنان</h3><small>Orthodontics</small></div>
+  <div class="card"><i></i><h3>طب الأسنان التجميلي</h3><small>Cosmetic Dentistry</small></div>
+  <div class="card"><i></i><h3>علاج اللثة</h3><small>Periodontal Care</small></div>
+  <div class="card"><i></i><h3>أسنان الأطفال</h3><small>Pediatric Dentistry</small></div>
+  <div class="card"><i></i><h3>التيجان والجسور</h3><small>Crowns &amp; Bridges</small></div>
+  <div class="card"><i></i><h3>طب الأسنان بالليزر</h3><small>Laser Dentistry</small></div>
+  <div class="card"><i></i><h3>جراحة الفم والوجه والفكين</h3><small>Oral &amp; Maxillofacial Surgery</small></div>
+  <div class="card"><i></i><h3>طب الأسنان للحالات الخاصة</h3><small>Special Care Dentistry</small></div>
+ </div>
+ <p class="note">أسماء الخدمات معروضة كاملة. الأسماء الرسمية المعتمدة بحاجة لتأكيد العيادة.</p>
+</div></section>
+
+<section class="lab" id="lab"><div class="wrap">
+ <div>
+  <div class="eyebrow">أسنان في نفس اليوم</div>
+  <h2>معمل أسنان داخل المركز</h2>
+  <p>يتيح المعمل الداخلي تجهيز التيجان والحشوات التجميلية دون الانتظار لمعمل خارجي، مع متابعة الطبيب لكل مرحلة. التفاصيل الفنية وأوقات التسليم تُؤكَّد من العيادة.</p>
+ </div>
+ <img src="img/lab.jpg" alt="غرفة علاج أسنان بيضاء ونظيفة (صورة توضيحية)" loading="lazy">
+</div></section>
+
+<section class="gal" id="gallery"><div class="wrap">
+ <div class="eyebrow">داخل العيادة</div>
+ <h2>معرض الصور</h2>
+ <div class="g">
+  <img src="img/g1.jpg" alt="طبيبة تفحص مريضاً" loading="lazy">
+  <img src="img/g2.jpg" alt="عيادة أسنان بيضاء" loading="lazy">
+  <img src="img/g3.jpg" alt="أدوات أسنان عن قرب" loading="lazy">
+  <img src="img/g4.jpg" alt="طبيب جالس بجوار كرسي الأسنان" loading="lazy">
+ </div>
+ <p class="credit">صور توضيحية من Pexels (ترخيص حر). ليست صور العيادة الفعلية.</p>
+</div></section>
+
+<section id="results"><div class="wrap">
+ <div class="eyebrow">ابتسامات بدقة عالية</div>
+ <h2>قبل وبعد</h2>
+ <p class="sub">مساحات جاهزة لحالات العيادة الحقيقية بعد موافقة المرضى. لا نعرض هنا أي نتائج مختلقة.</p>
+ <div class="ba">
+  <div class="card"><div class="pair"><div><em>قبل</em>[صورة حالة حقيقية]</div><div><em>بعد</em>[صورة حالة حقيقية]</div></div><h3>تقويم الأسنان</h3></div>
+  <div class="card"><div class="pair"><div><em>قبل</em>[صورة حالة حقيقية]</div><div><em>بعد</em>[صورة حالة حقيقية]</div></div><h3>طب الأسنان التجميلي</h3></div>
+  <div class="card"><div class="pair"><div><em>قبل</em>[صورة حالة حقيقية]</div><div><em>بعد</em>[صورة حالة حقيقية]</div></div><h3>العلاج الترميمي</h3></div>
+ </div>
+</div></section>
+
+<section class="br" id="branches"><div class="wrap">
+ <div class="eyebrow">زرنا</div>
+ <h2>فروعنا</h2>
+ <div class="brs">
+  <div class="card">
+   <h3>فرع المهندسين</h3>
+   <p><b>العنوان:</b> ٢٩ شارع جامعة الدول العربية، بجوار مترو ماركت، المهندسين، الجيزة</p>
+   <p><b>الهاتف:</b> <span class="ph">[رقم الفرع — يحدده العميل]</span></p>
+   <p><b>المواعيد:</b> <span class="ph">[مواعيد العمل — تُؤكَّد من العيادة]</span></p>
+   <a class="btn out" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=29+Gameat+Al+Dewal+Al+Arabeya+Mohandseen+Giza+Egypt">الاتجاهات على الخريطة</a>
+  </div>
+  <div class="card">
+   <h3>فرع الشيخ زايد</h3>
+   <p><b>العنوان:</b> جوستورا بلازا، البرج ٢، وحدة ٢٠٤، الشيخ زايد، الجيزة</p>
+   <p><b>الهاتف:</b> <span class="ph">[رقم الفرع — يحدده العميل]</span></p>
+   <p><b>المواعيد:</b> <span class="ph">[مواعيد العمل — تُؤكَّد من العيادة]</span></p>
+   <a class="btn out" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gustora+Plaza+Tower+2+Sheikh+Zayed+Giza+Egypt">الاتجاهات على الخريطة</a>
+  </div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <div>
+  <div class="eyebrow">تواصل معنا</div>
+  <h2>أرسل لنا رسالة</h2>
+  <p>نموذج تجريبي لعرض التصميم فقط. لا يتم إرسال أي بيانات لأي جهة.</p>
+  <p style="margin-top:14px"><b>الهاتف:</b> <span class="ph">[رقم الهاتف]</span></p>
+ </div>
+ <form id="f" novalidate>
+  <div id="fields">
+   <div class="f2">
+    <label>الاسم الكامل *<input name="n" autocomplete="name" required><span class="err"></span></label>
+    <label>البريد الإلكتروني *<input name="e" type="email" dir="ltr" autocomplete="email" required><span class="err"></span></label>
+    <label>رقم الهاتف *<input name="p" type="tel" dir="ltr" autocomplete="tel" required><span class="err"></span></label>
+    <label>الموضوع *<input name="s" required><span class="err"></span></label>
+   </div>
+   <label>رسالتك *<textarea name="m" required></textarea><span class="err"></span></label>
+   <button class="btn" type="submit" style="width:100%">إرسال (تجريبي)</button>
+  </div>
+  <div class="thanks" id="ty" role="status"><h3>شكراً لك ✔</h3><p>هذا عرض تصميم فقط، ولم يُرسل أي شيء.</p></div>
+ </form>
+</div></section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><h3>CDC · مراكز القاهرة لطب الأسنان</h3><p>عرض تصميم مقترح لإعادة تصميم الصفحة الرئيسية. غير رسمي وغير تابع للعيادة.</p></div>
+  <div><h3>روابط</h3><a href="#about">من نحن</a><a href="#services">العلاجات</a><a href="#gallery">معرض الصور</a><a href="#contact">تواصل معنا</a></div>
+  <div><h3>الفروع</h3><a href="#branches">المهندسين</a><a href="#branches">الشيخ زايد</a></div>
+  <div class="fine">تصميم مقترح للعرض فقط. الأرقام ومواعيد العمل والأسماء الرسمية بانتظار تأكيد العيادة.</div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var f=document.getElementById('f');
+ f.addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var ok=true;
+  f.querySelectorAll('input,textarea').forEach(function(el){
+   var m=el.parentNode.querySelector('.err'),v=el.value.trim(),msg='';
+   if(!v)msg='هذا الحقل مطلوب';
+   else if(el.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v))msg='بريد إلكتروني غير صحيح';
+   else if(el.type==='tel'&&!/^[0-9+\s-]{7,}$/.test(v))msg='رقم هاتف غير صحيح';
+   m.textContent=msg;if(msg)ok=false;
+  });
+  if(ok){document.getElementById('fields').style.display='none';document.getElementById('ty').style.display='block';}
+ });
+})();
+</script>
+</body>
+</html>
